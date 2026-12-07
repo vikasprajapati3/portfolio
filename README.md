@@ -2,7 +2,7 @@
 
 Personal portfolio built with React, Vite, and Tailwind CSS.
 
-🔗 **Live:** [portfolio-vikasprajapati.vercel.app](https://portfolio-vikasprajapati.vercel.app)
+🔗 **Live:** [vikasprajapati.vercel.app](https://vikasprajapati.vercel.app)
 
 ## Stack
 
