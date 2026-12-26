@@ -2,6 +2,22 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  color-scheme: dark;
+  --color-bg: #181818;
+  --color-ink: #f1f1f1;
+  --color-muted: #969696;
+  --color-line: #303030;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --color-bg: #f7f7f5;
+  --color-ink: #20201f;
+  --color-muted: #70706c;
+  --color-line: #e2e1dd;
+}
+
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 100px;

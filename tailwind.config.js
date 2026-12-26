@@ -4,10 +4,10 @@ export default {
   theme: {
     extend: {
       colors: {
-        bg: '#181818',
-        ink: '#f1f1f1',
-        muted: '#969696',
-        line: '#303030',
+        bg: 'var(--color-bg)',
+        ink: 'var(--color-ink)',
+        muted: 'var(--color-muted)',
+        line: 'var(--color-line)',
       },
       fontFamily: {
         sans: ['Inter', 'system-ui', 'sans-serif'],
